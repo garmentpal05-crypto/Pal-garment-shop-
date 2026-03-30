@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WhatsApp E-Store - Phone Login</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+</head>
+<body>
+    <!-- WhatsApp Login Modal -->
+    <div id="loginModal" class="modal active">
+        <div class="modal-content">
+            <div class="logo">
+                <i class="fab fa-whatsapp"></i>
+                <h2>WhatsApp Login</h2>
+            </div>
+            <p>Apna Phone Number enter karein</p>
+            <div class="phone-input">
+                <span>+91</span>
+                <input type="tel" id="phoneNumber" placeholder="98XXXXXXX" maxlength="10">
+            </div>
+            <button id="sendOtpBtn" class="btn-primary">
+                <i class="fas fa-paper-plane"></i> OTP Bhejo
+            </button>
+            <div id="otpSection" class="otp-section hidden">
+                <p>OTP enter karein (123456)</p>
+                <input type="text" id="otpInput" maxlength="6" placeholder="OTP">
+                <button id="verifyOtpBtn" class="btn-primary">Verify OTP</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Main Website -->
+    <div id="mainContent" class="main-content hidden">
+        <!-- Header -->
+        <header>
+            <div class="container">
+                <div class="logo-section">
+                    <i class="fab fa-whatsapp"></i>
+                    <h1>WhatsApp Store</h1>
+                </div>
+                <div class="user-info">
+                    <span id="userPhone"></span>
+                    <i class="fas fa-shopping-cart" id="cartIcon"></i>
+                    <span id="cartCount">0</span>
+                </div>
+            </div>
+        </header>
+
+        <!-- Hero Section -->
+        <section class="hero">
+            <div class="container">
+                <h2>Best Products Online</h2>
+                <p>WhatsApp se direct order karein</p>
+            </div>
+        </section>
+
+        <!-- Products Section -->
+        <section class="products">
+            <div class="container">
+                <h2>Our Products</h2>
+                <div id="productsContainer" class="products-grid">
+                    <!-- Products will load here -->
+                </div>
+            </div>
+        </section>
+
+        <!-- Cart Modal -->
+        <div id="cartModal" class="modal">
+            <div class="modal-content cart-modal">
+                <div class="cart-header">
+                    <h3>Shopping Cart</h3>
+                    <span id="closeCart" class="close">&times;</span>
+                </div>
+                <div id="cartItems"></div>
+                <div class="cart-total">
+                    <h3>Total: ₹<span id="cartTotal">0</span></h3>
+                    <button id="whatsappOrderBtn" class="btn-whatsapp">
+                        <i class="fab fa-whatsapp"></i> WhatsApp pe Order
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
